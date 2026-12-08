@@ -7,7 +7,7 @@
 
 I'm **Chuanhe Zhou**, a first-year master's student at the School of Artificial Intelligence, Jilin University. I studied Applied Mathematics at Harbin Engineering University from 2022 to 2026. My background in mathematical modeling and my experience building perception systems for RoboMaster shape how I approach robotics.
 
-My research interests are **robot learning**. I'm particularly interested in robot manipulation. I'd like to explore how models that predict the consequences of those actions can help robots evaluate plans before acting.
+My research interest is **robot learning**. I'm particularly interested in robot manipulation. I'd like to explore how models that predict the consequences of those actions can help robots evaluate plans before acting.
 
 On the engineering side, I've worked with camera and LiDAR observations, multi-frame object tracking and state estimation. 
 
