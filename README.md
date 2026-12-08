@@ -23,9 +23,7 @@ On the engineering side, I've worked with camera and LiDAR observations, multi-f
 
 ### Harbin Engineering University, Wings of Dream
 
-I competed with **Wings of Dream**, The RoboMaster Team of Harbin Engineering University. Founded in 2014, the team brings together students from several departments to build and test competition robots. Its mechanical, electronics and control, vision and hardware groups collaborate on the robots from design through competition. My work focused on perception for the Radar Station. [University team profile](https://qihang.hrbeu.edu.cn/2025/0903/c958a340596/page.htm)
-
-[2022 Eastern Regional team archive](https://news.hrbeu.edu.cn/info/1141/72263.htm)
+I competed with **Wings of Dream**, The RoboMaster Team of Harbin Engineering University. Founded in 2014, the team brings together students from several departments to build and test competition robots. Its mechanical, electronics and control, vision and hardware groups collaborate on the robots from design through competition. My work focused on perception for the Radar Station. 
 
 ### Selected projects
 
